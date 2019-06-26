@@ -6,6 +6,11 @@
 ### Usage example
 `layerNum = (index-1);`
 
+## Text
+`myText = comp("Title bar copy 8").layer("Header").text.sourceText;`
+
+## Text with no Source Text
+`myText == ""`
 
 # Math
 ## Math Round
