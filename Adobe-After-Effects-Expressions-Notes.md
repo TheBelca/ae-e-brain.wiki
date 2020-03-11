@@ -1,10 +1,17 @@
 
 # Layer
-## Index
+## Layer Index
 `(index)`
 
 ### Usage example
 `layerNum = (index-1);`
+
+## Layer Name
+`(name)`
+
+### Usage example
+`layerName = layer(name);`
+`layerNum = layerName.slice(0, 5);
 
 ## Text
 `myText = comp("Title bar copy 8").layer("Header").text.sourceText;`
