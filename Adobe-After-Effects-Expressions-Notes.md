@@ -11,6 +11,7 @@
 
 ### Usage example
 `layerName = layer(name);`
+
 `layerNum = layerName.slice(0, 5);`
 
 ## Text
