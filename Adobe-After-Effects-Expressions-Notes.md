@@ -10,7 +10,7 @@
 `(name)`
 
 ### Usage example
-`layerName = layer(name);`
+`layerName = (name);`
 
 `layerNum = layerName.slice(0, 5);`
 
